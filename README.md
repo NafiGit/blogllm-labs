@@ -19,3 +19,4 @@ Plain Python 3.10+, standard library plus numpy where noted. No API keys.
 | [college-board-reset-limits](college-board-reset-limits) | [The College Board Breach and the Password Reset Problem](https://blogllm.com/p/ai-agent-college-board-breach-artex) | `python reset_limits.py` |
 | [denial-of-wallet](denial-of-wallet) | [Denial of Wallet: Why Request Limits Don't Protect Your LLM Bill](https://blogllm.com/p/unprotected-ai-endpoints-can-drain-your-startups-api-budget-overnight) | `python wallet.py` |
 | [speclook-certified-exit](speclook-certified-exit) | [SpecLook: Make Visual Agents Fast by Guessing Where to Look](https://blogllm.com/p/speculating-where-to-look-for-fast-and-reliable-agentic-mllms) | `python speclook.py` |
+| [looped-transformers](looped-transformers) | [Looped Transformers: More Depth Without More Parameters](https://blogllm.com/p/looped-transformers-more-depth-without-more-parameters) | `python looped.py` (needs torch, about 20 min on CPU) |

@@ -1,0 +1,17 @@
+task: in-context linear regression, d=5, 10 examples per prompt, 2500 training steps, batch 128
+error = mean squared error on 2000 test prompts / d (lower is better)
+always predict 0      error 0.946
+least squares         error 0.000
+one_block  params  50,497  loops  1  error 0.201  train 49s
+looped     params  50,497  loops 12  error 0.011  train 506s
+stack_12   params 600,321  loops  1  error 0.006  train 654s
+looped model, trained with 12 loops, tested with more or fewer loops:
+  loops  1  error 0.556
+  loops  2  error 0.357
+  loops  4  error 0.067
+  loops  6  error 0.018
+  loops  8  error 0.010
+  loops 12  error 0.011
+  loops 16  error 0.026
+  loops 24  error 0.147
+  loops 32  error 0.454
