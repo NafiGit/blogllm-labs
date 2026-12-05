@@ -1,0 +1,8 @@
+one hour at the 20 RPM cap
+  RPM limit only, normal user: 1200 requests, 324,000 tokens
+  RPM limit only, abuser: 1200 requests, 19,200,000 tokens
+  token budget, normal user: served 185, rejected 1015, 49,950 tokens
+  token budget, abuser: served 0, rejected 1200, 0 tokens
+  token budget, abuser under input cap: served 20, rejected 1180, 50,000 tokens
+abort forwarded=False: generated 2000 tokens, client read 300, wasted 1700
+abort forwarded=True: generated 300 tokens, client read 300, wasted 0

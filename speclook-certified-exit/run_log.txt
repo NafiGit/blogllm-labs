@@ -1,0 +1,6 @@
+glimpse check passes when P(yes) >= sigmoid(1.0) = 0.731
+case 1 exit: True reliability: 1.991
+case 2 exit: False
+case 2 plain confidence rule would accept: True
+case 2 fused answer: silver reliability: 0.799
+speedup SpecLook: 7.8x, SpecLook-Fast: 9.9x
