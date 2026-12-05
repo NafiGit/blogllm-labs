@@ -1,0 +1,9 @@
+one variant, 6 samples, k=4:
+  6/6 correct -> pass^4 = 1.000
+  5/6 correct -> pass^4 = 0.333
+  4/6 correct -> pass^4 = 0.067
+  3/6 correct -> pass^4 = 0.000
+independent  single-answer accuracy=0.976  family reliability=0.696
+clustered    single-answer accuracy=0.968  family reliability=0.762
+if errors were independent, 16 answers at 0.978 each: 0.701
+an agent doing 50 steps at 0.978 each finishes clean: 0.329

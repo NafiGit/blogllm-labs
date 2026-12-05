@@ -1,0 +1,5 @@
+player_passes ['ignore', 'ignore', 'ignore', 'ignore', 'ignore', 'ignore', 'ignore', 'ignore']
+weapon_drawn ['confront', 'call_police', 'flee', 'flee', 'flee', 'flee', 'flee', 'confront']
+frame budget at 30 fps: 33.3 ms
+1000 NPCs decided in plain Python: 0.2 ms
+33000 NPCs decided in plain Python: 7.5 ms

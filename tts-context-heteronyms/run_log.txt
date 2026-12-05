@@ -1,0 +1,21 @@
+words: 126052
+words with 2+ pronunciations: 8447 (6.7%)
+of those, stress moves between entries: 1028
+they record a record
+  no context: ['record=/R AH0 K AO1 R D/', 'record=/R AH0 K AO1 R D/']
+  context   : ['record=/R AH0 K AO1 R D/', 'record=/R EH1 K ER0 D/']
+I object to the object
+  no context: ['object=/AA1 B JH EH0 K T/', 'object=/AA1 B JH EH0 K T/']
+  context   : ['object=/AH0 B JH EH1 K T/', 'object=/AA1 B JH EH0 K T/']
+we present the present
+  no context: ['present=/P R EH1 Z AH0 N T/', 'present=/P R EH1 Z AH0 N T/']
+  context   : ['present=/P R IY0 Z EH1 N T/', 'present=/P R EH1 Z AH0 N T/']
+read ['R EH1 D', 'R IY1 D']
+lead ['L EH1 D', 'L IY1 D']
+live ['L AY1 V', 'L IH1 V']
+wind ['W AY1 N D', 'W IH1 N D']
+tear ['T EH1 R', 'T IH1 R']
+bass ['B AE1 S', 'B EY1 S']
+g2p_en homograph entries: 371
+entries by POS cue: {'V': 366, 'N': 2, 'ADJ': 1, 'VBD': 1, 'VBN': 1}
+V entries where the verb form has earlier stress: 18 ['ALTERNATE', 'CONSUMMATE', 'COUNTERBALANCE', 'DIAGNOSES', 'EXPLOIT', 'EXPLOITS', 'FRAGMENT', 'IMPRINT', 'INVERSE', 'MANDATE', 'MISCONDUCT', 'OBJECT', 'PROCESSES', 'QUADRUPLE', 'REBEL', 'SEGMENT', 'SUBCONTRACT', 'TORMENT']

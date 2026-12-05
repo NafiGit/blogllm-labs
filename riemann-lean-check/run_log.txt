@@ -1,0 +1,26 @@
+trivial zeros (excluded by the definition):
+  zeta(-2) = 0.0
+  zeta(-4) = 0.0
+  zeta(-6) = 0.0
+first 10 non-trivial zeros:
+  # 1  re=0.5  im=14.13472514  |zeta|=5.2e-21
+  # 2  re=0.5  im=21.02203964  |zeta|=4.28e-21
+  # 3  re=0.5  im=25.01085758  |zeta|=1.08e-20
+  # 4  re=0.5  im=30.42487613  |zeta|=1.34e-20
+  # 5  re=0.5  im=32.93506159  |zeta|=2.33e-20
+  # 6  re=0.5  im=37.58617816  |zeta|=1.96e-20
+  # 7  re=0.5  im=40.91871901  |zeta|=2.82e-20
+  # 8  re=0.5  im=43.32707328  |zeta|=8.61e-21
+  # 9  re=0.5  im=48.00515088  |zeta|=2.35e-20
+  #10  re=0.5  im=49.77383248  |zeta|=3.2e-20
+off the line, zeta is not zero at the same height:
+  sigma=0.4  |zeta(sigma + i*14.134725)| = 0.08262
+  sigma=0.5  |zeta(sigma + i*14.134725)| = 5.198e-21
+  sigma=0.6  |zeta(sigma + i*14.134725)| = 0.07619
+how many zeros up to height T (counted) vs Riemann-von Mangoldt estimate:
+  T=50  counted=10  estimate=9.423
+  T=100  counted=29  estimate=29.0
+  T=200  counted=79  estimate=79.19
+zeros found ON the line below T=200 vs zeros counted in the whole strip:
+  on the line: 79  (zero #79 at im=198.01531, #80 at im=201.26475)
+  in the strip: 79

@@ -1,0 +1,7 @@
+level   score min/task output $ (index) time vs max tokens vs max
+max        65     41.9           11,000        1.00          1.00
+xhigh      62     25.4            5,760        0.61          0.52
+high       62     15.2            3,412        0.36          0.31
+medium     56      6.7            1,640        0.16          0.15
+low        54      5.6            1,396        0.13          0.13
+example request, 20,000 in / 8,000 out: $0.48

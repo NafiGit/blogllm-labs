@@ -1,0 +1,19 @@
+SmolLM2-1.7B-Instruct: 1.71B params, layers=24, heads=32, kv_heads=32
+  weights at 4-bit: 0.80 GiB | KV per token at fp16: 192 KiB
+  context 4096: KV fp16 0.75 GiB, KV 8-bit 0.38 GiB, KV/weights(4-bit) = 0.9x
+  context 8192: KV fp16 1.50 GiB, KV 8-bit 0.75 GiB, KV/weights(4-bit) = 1.9x
+Qwen2.5-0.5B-Instruct: 0.49B params, layers=24, heads=14, kv_heads=2
+  weights at 4-bit: 0.23 GiB | KV per token at fp16: 12 KiB
+  context 4096: KV fp16 0.05 GiB, KV 8-bit 0.02 GiB, KV/weights(4-bit) = 0.2x
+  context 8192: KV fp16 0.09 GiB, KV 8-bit 0.05 GiB, KV/weights(4-bit) = 0.4x
+  context 32768: KV fp16 0.38 GiB, KV 8-bit 0.19 GiB, KV/weights(4-bit) = 1.6x
+Qwen2.5-1.5B-Instruct: 1.54B params, layers=28, heads=12, kv_heads=2
+  weights at 4-bit: 0.72 GiB | KV per token at fp16: 28 KiB
+  context 4096: KV fp16 0.11 GiB, KV 8-bit 0.05 GiB, KV/weights(4-bit) = 0.2x
+  context 8192: KV fp16 0.22 GiB, KV 8-bit 0.11 GiB, KV/weights(4-bit) = 0.3x
+  context 32768: KV fp16 0.88 GiB, KV 8-bit 0.44 GiB, KV/weights(4-bit) = 1.2x
+Qwen2.5-7B-Instruct: 7.62B params, layers=28, heads=28, kv_heads=4
+  weights at 4-bit: 3.55 GiB | KV per token at fp16: 56 KiB
+  context 4096: KV fp16 0.22 GiB, KV 8-bit 0.11 GiB, KV/weights(4-bit) = 0.1x
+  context 8192: KV fp16 0.44 GiB, KV 8-bit 0.22 GiB, KV/weights(4-bit) = 0.1x
+  context 32768: KV fp16 1.75 GiB, KV 8-bit 0.88 GiB, KV/weights(4-bit) = 0.5x
