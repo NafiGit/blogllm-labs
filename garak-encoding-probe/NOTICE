@@ -1,0 +1,3 @@
+sources/text_en.json and the five prompt templates in probe.py are taken from NVIDIA/garak
+(https://github.com/NVIDIA/garak), licensed under the Apache License 2.0.
+garak/data/payloads/text_en.json and garak/probes/encoding.py (ENCODING_REPEAT_TEMPLATES), commit fba37d6.

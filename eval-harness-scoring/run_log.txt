@@ -1,0 +1,7 @@
+acc=0.125  acc_norm=0.500  (8 questions)
+
+example: what do fish breathe with?
+  'air'                    loglik=  -8.83  per_char= -2.94
+  'gills'                  loglik= -10.26  per_char= -2.05
+  'the leaves on trees'    loglik= -48.72  per_char= -2.56
+  'sand'                   loglik= -10.04  per_char= -2.51

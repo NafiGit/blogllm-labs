@@ -1,0 +1,6 @@
+naive check-then-call: overspent in 188/200 trials, lowest balance -200
+lock around check+call: overspent in 0/200 trials, lowest balance 10
+atomic UPDATE ... WHERE: overspent in 0/20 trials, lowest balance 10
+balance: -40
+without key: 40
+with key: 70
