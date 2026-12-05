@@ -1,0 +1,4 @@
+requests in one hour: 1800
+reset emails sent, no limit: 1800
+reset emails sent, 3/email + 20/IP per hour: 100
+same limits, bot spread over 100 IPs: 600

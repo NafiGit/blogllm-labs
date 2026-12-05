@@ -16,3 +16,4 @@ Plain Python 3.10+, standard library plus numpy where noted. No API keys.
 | [fable-5-2-effort](fable-5-2-effort) | [Fable 5.2: What 1,000 Agents Built, and Which Effort Level to Pay For](https://blogllm.com/p/fable-5-2-1000-agents-built-an-operating-system-in-8-days) | `python effort.py` |
 | [on-device-kv-cache](on-device-kv-cache) | [When the KV Cache Outgrows the Model on Your Device](https://blogllm.com/p/on-device-llm-memory-is-a-kv-cache-problem-not-a-weights-problem) | `python kv_vs_weights.py` (downloads 4 config.json files) |
 | [tts-context-heteronyms](tts-context-heteronyms) | [Why Text-to-Speech Needs the Whole Sentence](https://blogllm.com/p/context-is-key-in-ai-speech-generation) | `python heteronyms.py` (downloads CMUdict) |
+| [college-board-reset-limits](college-board-reset-limits) | [The College Board Breach and the Password Reset Problem](https://blogllm.com/p/ai-agent-college-board-breach-artex) | `python reset_limits.py` |
